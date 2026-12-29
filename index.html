@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grace Haven Church</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">Grace Haven</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a><a href="#ministries">Ministries</a><a href="#sermons">Sermons</a>
+      <a href="#events">Events</a><a href="#give">Give</a><a class="btn" href="#visit">Plan a visit</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="slot bg"><span>assets/videos/hero.mp4</span><video src="hero2.mp4" autoplay muted loop playsinline preload="metadata"></video></div>
+      <svg class="rose" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+      <div class="hero-text">
+        <h1>Come as you are.<br>Leave made new.</h1>
+        <p>A family of faith where every person is welcomed, prayed for and known.</p>
+        <div class="actions"><a class="btn" href="#visit">Plan a visit</a><a class="btn ghost" href="#sermons">Watch sermons</a></div>
+        <div class="countdown"><span>Next Sunday service in</span><strong id="timer"></strong></div>
+      </div>
+      <div class="windows"><div class="slot"><span>assets/images/hero-left.jpg</span><img src="chu.png" alt="People worshipping" onerror="this.remove()"></div><div class="slot"><span>assets/images/hero-middle.jpg</span><img src="chu2.jpg" alt="Our congregation" onerror="this.remove()"></div><div class="slot"><span>assets/images/hero-right.jpg</span><img src="chu3.jpg" alt="Fellowship" onerror="this.remove()"></div></div>
+    </section>
+
+    <ul class="times">
+      <li><b>Sunday worship</b>8:00 am and 10:00 am</li>
+      <li><b>Bible study</b>Tuesday, 6:00 pm</li>
+      <li><b>Prayer night</b>Friday, 6:00 pm</li>
+    </ul>
+
+    <section class="verse"><blockquote id="verse">“Come unto me, all ye that labour and are heavy laden, and I will give you rest.”</blockquote><cite id="ref">Matthew 11:28</cite></section>
+
+    <section class="section split" id="about">
+      <div class="slot arch"><span>assets/images/pastor.jpg</span><img src="pastor.jpg" alt="Our pastor" onerror="this.remove()"></div>
+      <div>
+        <h2>A warm welcome from our pastor</h2>
+        <p>Whether you have followed Christ for years or are only curious, there is a seat for you here. We gather to worship, learn the Word and serve our community.</p>
+        <p><b>Pastor John Ade</b>, Senior Pastor</p>
+      </div>
+    </section>
+
+    <section class="section dark" id="ministries">
+      <h2>Find your people</h2>
+      <div class="panels">
+        <article><div class="slot"><span>assets/images/children.jpg</span><img src="children.jpg" alt="Children's church" onerror="this.remove()"></div><h3>Children</h3><p>Safe, joyful Bible lessons every Sunday.</p></article>
+        <article><div class="slot"><span>assets/images/youth.jpg</span><img src="youth.jpg" alt="Youth fellowship" onerror="this.remove()"></div><h3>Youth</h3><p>Friendship, mentoring and honest questions.</p></article>
+        <article><div class="slot"><span>assets/images/choir.jpg</span><img src="choir.jpg" alt="The choir" onerror="this.remove()"></div><h3>Music</h3><p>Sing or play and help lead worship.</p></article>
+        <article><div class="slot"><span>assets/images/outreach.jpg</span><img src="outreach.jpg" alt="Community outreach" onerror="this.remove()"></div><h3>Outreach</h3><p>Serving our neighbours with food and care.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="sermons">
+      <h2>Recent sermons</h2>
+      <div class="grid three">
+        <article><div class="slot"><span>assets/videos/sermon1.mp4</span><video src="sermon1.mp4" controls preload="metadata"></video></div><h3>Walking by faith</h3><p>Hebrews 11</p></article>
+        <article><div class="slot"><span>assets/videos/sermon2.mp4</span><video src="sermon 2.mp4" controls preload="metadata"></video></div><h3>Rest for the weary</h3><p>Matthew 11:28</p></article>
+        <article><div class="slot"><span>assets/videos/sermon3.mp4</span><video src="sermon3.mp4" controls preload="metadata"></video></div><h3>Love your neighbour</h3><p>Luke 10</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="events">
+      <h2>Coming up</h2>
+      <ul class="events">
+        <li><time datetime="2026-12-31">31 Dec</time><div><h3>Crossover night</h3><p>Thank God for the year and welcome 2027. 10:00 pm.</p></div></li>
+        <li><time datetime="2027-01-04">4 Jan</time><div><h3>Week of prayer begins</h3><p>Evenings at 6:00 pm in the main hall.</p></div></li>
+        <li><time datetime="2027-01-24">24 Jan</time><div><h3>Thanksgiving Sunday</h3><p>Bring your family and a testimony.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="section" id="new">
+      <h2>Your first Sunday</h2>
+      <ol class="steps">
+        <li><h3>Arrive</h3><p>Come 15 minutes early. A greeter will meet you at the door.</p></li>
+        <li><h3>Worship</h3><p>Enjoy about two hours of praise, prayer and teaching.</p></li>
+        <li><h3>Connect</h3><p>Join us afterwards to meet the pastors and ask anything.</p></li>
+      </ol>
+    </section>
+
+    <section class="section dark" id="gallery">
+      <h2>Life at Grace Haven</h2>
+      <div class="gallery"><div class="slot"><span>assets/images/gallery1.jpg</span><img src="Church life photo 1.jpg" alt="Church life photo 1" onerror="this.remove()"></div><div class="slot"><span>assets/images/gallery2.jpg</span><img src="Church life photo 2.jpg" alt="Church life photo 2" onerror="this.remove()"></div><div class="slot"><span>assets/images/gallery3.jpg</span><img src="Church life photo 3.jpg" alt="Church life photo 3" onerror="this.remove()"></div><div class="slot"><span>assets/images/gallery4.jpg</span><img src="Church life photo 4.jpg" alt="Church life photo 4" onerror="this.remove()"></div><div class="slot"><span>assets/images/gallery5.jpg</span><img src="Church life photo 5.jpg" alt="Church life photo 5" onerror="this.remove()"></div><div class="slot"><span>assets/images/gallery6.jpg</span><img src="Church life photo 6.jpg" alt="Church life photo 6" onerror="this.remove()"></div></div>
+      <dialog id="lightbox"><img alt=""><form method="dialog"><button class="btn">Close</button></form></dialog>
+    </section>
+
+    <section class="section faq">
+      <h2>Questions visitors ask</h2>
+      <details><summary>What should I wear?</summary><p>Anything modest that you are comfortable in.</p></details>
+      <details><summary>Is there a place for my children?</summary><p>Yes. Children’s church runs during both Sunday services.</p></details>
+      <details><summary>Do I have to give?</summary><p>No. Visitors are our guests.</p></details>
+    </section>
+
+    <section class="section give" id="give">
+      <h2>Give with a grateful heart</h2>
+      <p>Your gifts support worship, outreach and families in need.</p>
+      <p class="account">Bank name: moniepoint<br>Account name: Grace Haven Church<br>Account number: 7061652280</p>
+    </section>
+
+    <section class="section split" id="visit">
+      <div>
+        <h2>Plan your visit</h2>
+        <p>12 Church Road, add your city here<br>+234 000 000 0000<br>hello@yourchurch.org</p>
+        <div class="slot map"><span>assets/images/church.jpg</span><img src="chu2.jpg" alt="Our church building" onerror="this.remove()"></div>
+      </div>
+      <form id="form">
+        <label>Your name<input name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Message or prayer request<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn">Send by email</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Grace Haven Church. All are welcome.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
